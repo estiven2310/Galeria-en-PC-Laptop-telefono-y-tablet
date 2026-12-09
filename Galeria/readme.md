@@ -4,7 +4,7 @@ Curso:4to D
 
 ## Como se veria la galeria en PC/Laptop,Telefono y Tablet
 
-# PC/Tablet
+# PC/Laptop
 
 ![PC/Tablet](<Captura de pantalla 2026-12-08 215225.png>)
 
