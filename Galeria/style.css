@@ -1,0 +1,43 @@
+body{
+
+background-color:#6652c0;
+}
+
+.galeria{
+display: grid;
+grid-template-columns:repeat(3, 1fr) ;
+grid-auto-rows:200px ;
+gap:1rem ;
+}
+
+.galeria figure{ margin:0;}
+.galeria img {
+    
+width:100%;
+height:100%;
+object-fit:contain;
+}
+.destacada{grid-column:span 2;}
+.alta{grid-row:span 2;}
+
+@media (Max-width: 788px ) {
+  .galeria {
+    grid-template-columns:repeat(1, 1fr);
+    padding: 23px;
+    gap: 17px;
+  }
+}
+
+@media (Max-width: 480px) {
+  .galeria {
+    grid-template-columns: 1fr;
+    padding: 15px;
+    gap: 12px;
+  }
+}
+
+
+
+
+
+
